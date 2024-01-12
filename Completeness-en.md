@@ -4,8 +4,8 @@ The elements correspond to possible coloring options in terms of completeness an
 
 ### Elements
 
-- Incomplete - not all cells are painted.
-- Right - all cells are colored and this coloring is possible.
-- Wrong - all cells are colored, but this coloring is not possible.
+- `Incomplete` - not all cells are painted.
+- `Right` - all cells are colored and this coloring is possible.
+- `Wrong` - all cells are colored, but this coloring is not possible.
 
 **Previously:** ([Color](Color-en)) **Start:** ([Review](Review)) **Next:** ([Face](Face-en))
