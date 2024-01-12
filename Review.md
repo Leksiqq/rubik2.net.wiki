@@ -1,3 +1,5 @@
+**Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
+
 The **Net.Leksi.LibRubik2** library allows you to calculate the state of a 2x2x2 Rubik's cube under various movements. It also allows you to generate instructions to restore it to its assembled state. Can be useful in applications for training, for visualization, for returning the cube to its solved state.
 
 All classes are contained in the `Net.Leksi.Rubik2` namespace.
