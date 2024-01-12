@@ -4,13 +4,13 @@ The **Net.Leksi.LibRubik2** library allows you to calculate the state of a 2x2x2
 
 All classes are contained in the `Net.Leksi.Rubik2` namespace.
 
-* [Calculator](Calculator-ru) - the main class that provides methods.
-* [Color](Color-ru) - set of edge colors.
-* [Completeness](Completeness-ru) - a set of statuses for the current coloring.
-* [Face](Face-ru) - a set of faces and projections.
-* [Move](Move-ru) - an object that describes one movement performed by a face or projection.
-* [Spin](Spin-ru) - a set of movements performed by edges and projections.
-* [State](State-ru) - an object that describes the state (coloring) of the cube.
+* [Calculator](Calculator-en) - the main class that provides methods.
+* [Color](Color-en) - set of edge colors.
+* [Completeness](Completeness-en) - a set of statuses for the current coloring.
+* [Face](Face-en) - a set of faces and projections.
+* [Move](Move-en) - an object that describes one movement performed by a face or projection.
+* [Spin](Spin-en) - a set of movements performed by edges and projections.
+* [State](State-en) - an object that describes the state (coloring) of the cube.
 
 It is also suggested that you familiarize yourself with the demo project:
 - [Demo:Rubik2Console](Demo-Rubik2Console) - a console application that uses the capabilities of the library.
@@ -19,4 +19,4 @@ Sources are [here](../tree/master)
 
 NuGet Package: [Net.Leksi.LibRubik2](https://www.nuget.org/packages/Net.Leksi.LibRubik2/)
 
-**Next:** ([Calculator](Calculator-ru))
+**Next:** ([Calculator](Calculator-en))
