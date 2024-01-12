@@ -4,11 +4,11 @@
 
 ### Элементы
 
-- Blue - синий.
-- Green - зелёный.
-- Orange - оранжевый.
-- Red - красный.
-- White - белый.
-- Yellow - жёлтый.
+- `Blue` - синий.
+- `Green` - зелёный.
+- `Orange` - оранжевый.
+- `Red` - красный.
+- `White` - белый.
+- `Yellow` - жёлтый.
 
 **Раньше:** ([Calculator](Calculator-ru)) **Начало:** ([Обзор](Обзор)) **Дальше:** ([Completeness](Completeness-ru))
