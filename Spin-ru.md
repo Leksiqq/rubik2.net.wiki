@@ -11,4 +11,6 @@
 Направление вращения соответствует положению, как будто вы мысленно смотрите на соответствующую грань или проекцию.
 
 ### Примеры
-![front-clockwise](https://github.com/Leksiqq/rubik2.net/assets/103742789/fe87c2e9-4f44-426f-b08b-184577fb111f)
+|![front-clockwise](https://github.com/Leksiqq/rubik2.net/assets/103742789/fe87c2e9-4f44-426f-b08b-184577fb111f)|
+|---|
+|Front:ClockWise|
