@@ -1,4 +1,4 @@
-# Color enumeration
+# enum Color
 
 The elements correspond to the colors of the faces of the cube.
 
