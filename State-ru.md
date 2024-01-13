@@ -14,3 +14,5 @@
 |![front](https://github.com/Leksiqq/rubik2.net/assets/103742789/3d94bfcf-ad31-4948-8a34-daf5b4365375)|![bottom](https://github.com/Leksiqq/rubik2.net/assets/103742789/375f3bdd-1b21-4d95-9790-bd077cac271a)|![back](https://github.com/Leksiqq/rubik2.net/assets/103742789/79b16838-9cf9-4be4-9eea-67e190eb0633)|![top](https://github.com/Leksiqq/rubik2.net/assets/103742789/d2b59592-d220-4cee-a63c-ffa8a6c2ea64)|![right](https://github.com/Leksiqq/rubik2.net/assets/103742789/234246e4-5c2f-4739-b229-b19f92210c51)|![left](https://github.com/Leksiqq/rubik2.net/assets/103742789/626a4877-6887-4427-ab61-b7ccbca7c47d)|
 |---|---|---|---|---|---|
 |`Front`|`Bottom`|`Back`|`Top`|`Right`|`Left`|
+
+**Раньше:** ([Spin](Spin-ru)) **Начало:** ([Обзор](Обзор)) **Дальше:** ([Демо:Rubik2Console](Демо-Rubik2Console))
