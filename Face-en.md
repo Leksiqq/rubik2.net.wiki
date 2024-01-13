@@ -1,3 +1,5 @@
+**Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
+
 # Face enum
 
 The elements correspond to the faces and projections of the cube.
