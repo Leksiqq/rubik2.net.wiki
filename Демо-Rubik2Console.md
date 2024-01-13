@@ -40,5 +40,6 @@ _> Rubik2Console -s "goyg byrr bbwb gorg ywrw owyo"_
 Например для перехода: 
 |![front3](https://github.com/Leksiqq/rubik2.net/assets/103742789/423bf39a-d640-45c6-9888-abed72cabdb9)|![front4](https://github.com/Leksiqq/rubik2.net/assets/103742789/853ffb18-d5d1-43eb-b9a0-fe007626b30d)|
 |-|-|
+понадобится повернуть проекцию `TopBottom` против часовой стрелки.
 
 
