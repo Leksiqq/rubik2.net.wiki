@@ -30,6 +30,6 @@
 _> Rubik2Console -s "goyg byrr bbwb gorg ywrw owyo"_
 
 После запуска получим инструкцию и конечное положение:
-![run1](https://github.com/Leksiqq/rubik2.net/assets/103742789/ad2ef766-6cdb-4108-86b1-2d21e73b5330)
+![run1](https://github.com/Leksiqq/rubik2.net/assets/103742789/d6d20e5e-e1c5-423b-8c55-453e4cce0f5f)
 
 
