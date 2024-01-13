@@ -10,4 +10,6 @@
 |-|-|-|-|-|-|
 |Front|Bottom|Back|Top|Right|Left|
 
-`Rubik2Console -s "goyg byrr bbwb gorg ywrw owyo"`.
+````
+Rubik2Console -s "goyg byrr bbwb gorg ywrw owyo"
+````.
