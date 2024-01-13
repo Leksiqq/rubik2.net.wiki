@@ -15,13 +15,7 @@
 |---|---|---|---|---|---|
 |`Front`|`Bottom`|`Back`|`Top`|`Right`|`Left`|
 
-|![front1](https://github.com/Leksiqq/rubik2.net/assets/103742789/a3721c24-2bae-42ae-9065-a16c6e781405)
-|![bottom1](https://github.com/Leksiqq/rubik2.net/assets/103742789/29c7f228-7509-4b24-bfe8-1f2171eba2ff)
-|![back1](https://github.com/Leksiqq/rubik2.net/assets/103742789/08d51a19-978f-431c-9ded-3a7cb61ecca1)
-|![top1](https://github.com/Leksiqq/rubik2.net/assets/103742789/4e4309f8-7542-4ed4-90dd-11c5957e6268)
-|![right1](https://github.com/Leksiqq/rubik2.net/assets/103742789/102c818c-1fd3-4be4-9000-4c7f0d3af3be)
-|![left1](https://github.com/Leksiqq/rubik2.net/assets/103742789/6d7c9c0b-7e4a-40b0-b479-81053f9c0fe8)
-|
+|![front1](https://github.com/Leksiqq/rubik2.net/assets/103742789/a3721c24-2bae-42ae-9065-a16c6e781405)|![bottom1](https://github.com/Leksiqq/rubik2.net/assets/103742789/29c7f228-7509-4b24-bfe8-1f2171eba2ff)|![back1](https://github.com/Leksiqq/rubik2.net/assets/103742789/08d51a19-978f-431c-9ded-3a7cb61ecca1)|![top1](https://github.com/Leksiqq/rubik2.net/assets/103742789/4e4309f8-7542-4ed4-90dd-11c5957e6268)|![right1](https://github.com/Leksiqq/rubik2.net/assets/103742789/102c818c-1fd3-4be4-9000-4c7f0d3af3be)|![left1](https://github.com/Leksiqq/rubik2.net/assets/103742789/6d7c9c0b-7e4a-40b0-b479-81053f9c0fe8)|
 |---|---|---|---|---|---|
 |`Front`|`Bottom`|`Back`|`Top`|`Right`|`Left`|
 
