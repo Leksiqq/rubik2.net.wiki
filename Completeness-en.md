@@ -1,3 +1,5 @@
+**Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
+
 # Completeness enum
 
 The elements correspond to possible coloring options in terms of completeness and correctness.
