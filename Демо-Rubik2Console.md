@@ -25,4 +25,6 @@
 |-|-|-|-|-|-|
 |Front|Bottom|Back|Top|Right|Left|
 
-_Rubik2Console -s "goyg byrr bbwb gorg ywrw owyo"_
+командная строка будет выглядеть: 
+
+_> Rubik2Console -s "goyg byrr bbwb gorg ywrw owyo"_
