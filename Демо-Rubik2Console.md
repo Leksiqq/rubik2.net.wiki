@@ -21,19 +21,7 @@
 
 Цвета должны быть перечислены в порядке, описанном здесь: [State](State-ru). 
 Для удобства восприятия строка может содержать пробелы. Например, для состояния:
-|
-![front2](https://github.com/Leksiqq/rubik2.net/assets/103742789/08ea3047-e05e-4221-aa72-576b6696aee7)
-|
-![bottom2](https://github.com/Leksiqq/rubik2.net/assets/103742789/4f3fbab7-e6d2-4f33-a3b6-07504127da0d)
-|
-![back2](https://github.com/Leksiqq/rubik2.net/assets/103742789/25b0742a-af82-42ab-bfef-0348eeb6878a)
-|
-![top2](https://github.com/Leksiqq/rubik2.net/assets/103742789/b880c310-f103-4313-8c89-c1e15a29dbb9)
-|
-![right2](https://github.com/Leksiqq/rubik2.net/assets/103742789/ec41858b-dfcf-4dd0-a119-dc20193fec8f)
-|
-![left2](https://github.com/Leksiqq/rubik2.net/assets/103742789/9017cbdc-8045-4e3f-b1de-4913729b90de)
-|
+|![front2](https://github.com/Leksiqq/rubik2.net/assets/103742789/08ea3047-e05e-4221-aa72-576b6696aee7)|![bottom2](https://github.com/Leksiqq/rubik2.net/assets/103742789/4f3fbab7-e6d2-4f33-a3b6-07504127da0d)|![back2](https://github.com/Leksiqq/rubik2.net/assets/103742789/25b0742a-af82-42ab-bfef-0348eeb6878a)|![top2](https://github.com/Leksiqq/rubik2.net/assets/103742789/b880c310-f103-4313-8c89-c1e15a29dbb9)|![right2](https://github.com/Leksiqq/rubik2.net/assets/103742789/ec41858b-dfcf-4dd0-a119-dc20193fec8f)|![left2](https://github.com/Leksiqq/rubik2.net/assets/103742789/9017cbdc-8045-4e3f-b1de-4913729b90de)|
 |-|-|-|-|-|-|
 |Front|Bottom|Back|Top|Right|Left|
 
