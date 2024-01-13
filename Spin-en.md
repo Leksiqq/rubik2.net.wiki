@@ -1,3 +1,5 @@
+**Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
+
 # Spin enum
 The elements correspond to possible options for rotation of a face or projection.
 
