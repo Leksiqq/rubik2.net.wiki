@@ -53,7 +53,7 @@ _Rubik2Console>go /s "goyg byrr bbwb gorg ywrw owyo"_
 |-|-|
 
 понадобится повернуть проекцию `TopBottom` против часовой стрелки.
-![run3](https://github.com/Leksiqq/rubik2.net/assets/103742789/55d408c6-497c-4e33-9a36-8a36b766622c)
+![run3](https://github.com/Leksiqq/rubik2.net/assets/103742789/8c0c608d-235c-4d2b-8b31-a95e011bee20)
 
 ### Вывод инструкции для перехода между двумя заданными состояниями
 
