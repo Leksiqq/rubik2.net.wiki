@@ -37,8 +37,7 @@ The colors must be listed in the order described here: [State](State-en).
 If you use a different letter or set an order that is impossible in reality, the application will throw an error.
 For ease of perception, the line may contain spaces. For example, for the state:
 |![front2](https://github.com/Leksiqq/rubik2.net/assets/103742789/08ea3047-e05e-4221-aa72-576b6696aee7)|![bottom2](https://github.com/Leksiqq/rubik2.net/assets/103742789/4f3fbab7-e6d2-4f33-a3b6-07504127da0d)|![back2](https://github.com/Leksiqq/rubik2.net/assets/103742789/25b0742a-af82-42ab-bfef-0348eeb6878a)|![top2](https://github.com/Leksiqq/rubik2.net/assets/103742789/b880c310-f103-4313-8c89-c1e15a29dbb9)|![right2](https://github.com/Leksiqq/rubik2.net/assets/103742789/ec41858b-dfcf-4dd0-a119-dc20193fec8f)|
-![left2](https://github.com/Leksiqq/rubik2.net/assets/103742789/b1ff016b-cd02-44a9-9b48-a08c504f5cec)
-|
+![left2](https://github.com/Leksiqq/rubik2.net/assets/103742789/b1ff016b-cd02-44a9-9b48-a08c504f5cec)|
 |-|-|-|-|-|-|
 |Front|Bottom|Back|Top|Right|Left|
 
