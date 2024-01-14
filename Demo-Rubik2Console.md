@@ -1,3 +1,5 @@
+**Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
+
 # Demo:Rubik2Console
 
 The **Rubik2Console.exe** application demonstrates the use of the **Net.Leksi.LibRubik2** library. When launched, a console window appears:
@@ -96,3 +98,5 @@ For example, let's perform in reverse order, that is, from last to first and cha
 
 ### Reading states from a file
 Instead of strings, you can pass the path to the files in which the states are recorded. To do this, instead of the `/s`, `/ts` and `/is` switches, you should use the `/f`, `/tf` and `/if` keys.
+
+**Previously:** ([State](State-en)) **Start:** ([Review](Review))
