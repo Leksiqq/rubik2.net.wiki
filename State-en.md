@@ -6,7 +6,7 @@ Determines the instant state of the cube.
 
 ### Properties
 
-- `public Color this[int index] { get; set; }` - indexer for reading and writing cell color. `index` can have values from 0 to 23. The cells are numbered in the following order. Cells 0, 1 - top row `Front`; cells 2, 3 - bottom row `Front`. Then we rotate the `RightLeft` projection clockwise, cells 4-7 are `Bottom` cells in the resulting position; rotate the `RightLeft` projection clockwise, cells 8-11 of the `Back` cell in the resulting position; rotate the `RightLeft` projection clockwise, cells 12-15 - `Top` cells in the resulting position; rotate the `RightLeft` projection clockwise, cells 16-19 - `Right` cells, cells 20-23 - `Left` cells.
+- `public Color this[int index] { get; set; }` - indexer for reading and writing cell color. `index` can have values from 0 to 23. The cells are numbered in the following order. Cells 0, 1 - top row `Front`; cells 2, 3 - bottom row `Front`. Then we rotate the `RightLeft` projection clockwise, cells 4-7 are `Bottom` cells in the resulting position; rotate the `RightLeft` projection clockwise, cells 8-11 of the `Back` cell in the resulting position; rotate the `RightLeft` projection clockwise, cells 12-15 - `Top` cells in the resulting position; rotate the `RightLeft` projection clockwise, cells 16-19 - `Right` cells, cells 20-23 - `Left` cells. If `index` is out of range, an `IndexOutOfRange` exception is raised with `HResult == 1` and `Data["index"] == index`.
 - `public Completeness Completeness { get; }` - returns the completeness and correctness of the current coloring.
 
 ### Example
