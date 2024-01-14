@@ -5,9 +5,9 @@ The elements correspond to possible options for rotation of a face or projection
 
 ### Elements
 
-- `ClockWise` - 90 degrees clockwise.
-- `CounterClockWise` - 90 degrees counterclockwise.
-- `HalfTurn` - 180 degrees.
+- `ClockWise` - 90° clockwise.
+- `CounterClockWise` - 90° counterclockwise.
+- `HalfTurn` - 180°.
 
 The direction of rotation corresponds to the position as if you were mentally looking at the corresponding face or projection.
 
