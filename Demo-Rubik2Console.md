@@ -16,7 +16,7 @@ Calling `go /?` opens this page.
 
 [Getting the final state using a given instruction](#obtaining-the-final-state-using-a-given-instruction)
 
-[Reading states from file](#%D1%87%D1%82%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D1%81%D1%82% D0%BE%D1%8F%D0%BD%D0%B8%D0%B9-%D0%B8%D0%B7-%D1%84%D0%B0%D0%B9%D0%BB%D0%B0)
+[Reading states from file](#reading-states-from-a-file)
 
 ### Output instructions for assembling a disassembled cube
 
