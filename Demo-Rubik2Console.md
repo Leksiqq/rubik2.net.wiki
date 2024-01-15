@@ -101,6 +101,6 @@ For example, let's perform in reverse order, that is, from last to first and cha
 ![run4](https://github.com/Leksiqq/rubik2.net/assets/103742789/0ca83286-fddd-4d7a-a443-16e549722124)
 
 ### Reading states from a file
-Instead of strings, you can pass the path to the files in which the states are recorded. To do this, instead of the `/s`, `/ts` and `/is` switches, you should use the `/f`, `/tf` and `/if` keys.
+Instead of strings, you can pass the path to the files in which the states are recorded. To do this, instead of the `/s`, `/ts` and `/is` switches, you should use the `/f`, `/tf` and `/if` switches.
 
 **Previously:** ([State](State-en)) **Start:** ([Review](Review))
