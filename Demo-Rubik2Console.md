@@ -91,9 +91,9 @@ The initial state is set with the `/s` key, the instruction is set with the `/is
 
 \<rotation\>:
 
-**>** - clockwise.
+**>** - 90° clockwise.
 
-**<** - counterclockwise.
+**<** - 90° counterclockwise.
 
 **v** - 180°
 
