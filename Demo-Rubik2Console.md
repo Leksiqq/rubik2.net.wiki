@@ -2,7 +2,11 @@
 
 # Demo:Rubik2Console
 
-The **Rubik2Console.exe** application demonstrates the use of the **Net.Leksi.LibRubik2** library. When launched, a console window appears:
+The **Rubik2Console.exe** application demonstrates the use of the **Net.Leksi.LibRubik2** library. 
+
+It can be installed [from here](https://leksiqq.github.io/Rubik2Console/?lang=en).
+
+When launched, a console window appears:
 
 ![run0](https://github.com/Leksiqq/rubik2.net/assets/103742789/c529d4e4-2560-4d50-8e75-56924f23ea22)
 
