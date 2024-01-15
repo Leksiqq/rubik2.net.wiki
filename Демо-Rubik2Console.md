@@ -1,6 +1,10 @@
 # Демо:Rubik2Console
 
-Приложение **Rubik2Console.exe** демонстрирует использование библиотеки **Net.Leksi.LibRubik2**. При запуске появляется консольное окно:
+Приложение **Rubik2Console.exe** демонстрирует использование библиотеки **Net.Leksi.LibRubik2**. 
+
+Его можно установить [отсюда](https://leksiqq.github.io/Rubik2Console/).
+
+При запуске появляется консольное окно:
 
 ![run0](https://github.com/Leksiqq/rubik2.net/assets/103742789/c529d4e4-2560-4d50-8e75-56924f23ea22)
 
