@@ -19,7 +19,7 @@ Calling `go /?` opens this page.
 
 [Output instructions for transition between two specified states](#output-an-instruction-to-transition-between-two-specified-states)
 
-[Getting the final state using a given instruction](#obtaining-the-final-state-using-a-given-instruction)
+[Getting the target state using a given instruction](#obtaining-the-target-state-using-a-given-instruction)
 
 [Reading states from file](#reading-states-from-a-file)
 
@@ -68,7 +68,7 @@ You will need to rotate the `TopBottom` projection counterclockwise.
 
 In the previous section we already used this to demonstrate the reversal of the entire cube. You should use the `/ts` switch with the target state line. In this case, both states can be disassembled or both assembled, or one can be assembled and the other disassembled and vice versa.
 
-### Obtaining the final state using a given instruction
+### Obtaining the target state using a given instruction
 
 The initial state is set with the `/s` key, the instruction is set with the `/is` key. Each instruction step is separated by a space and has the form `<face/projection>:<rotation>`, where <face/projection>:
 **f** - `Front`,
