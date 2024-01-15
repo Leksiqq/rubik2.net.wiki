@@ -56,7 +56,7 @@ After launch, we get instructions and final state:
 You can use the `/v` switch to display states after each rotation:
 ![run2](https://github.com/Leksiqq/rubik2.net/assets/103742789/d850c0f6-3ac3-4bc7-a46f-57ecb3074e2d)
 
-Each rotation in the instructions is designated `<face/projection>:<rotation>`, possible options for faces and projections are described here: [Face](Face-ru), for rotations here: [Spin](Spin-ru). It should be noted that when we are talking about a face, we rotate the corresponding layer, and in the case of a projection, we rotate the entire cube.
+Each rotation in the instructions is designated `<face/projection>:<rotation>`, possible options for faces and projections are described here: [Face](Face-en), for rotations here: [Spin](Spin-en). It should be noted that when we are talking about a face, we rotate the corresponding layer, and in the case of a projection, we rotate the entire cube.
 For example for transition:
 |![front3](https://github.com/Leksiqq/rubik2.net/assets/103742789/423bf39a-d640-45c6-9888-abed72cabdb9)|![front4](https://github.com/Leksiqq/rubik2.net/assets/103742789/853ffb18-d5d1-43eb-b9a0-fe007626b30d)|
 |-|-|
