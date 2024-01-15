@@ -66,7 +66,7 @@ You will need to rotate the `TopBottom` projection counterclockwise.
 
 ### Output an instruction to transition between two specified states
 
-In the previous section we already used this to demonstrate the reversal of the entire cube. You should use the `/ts` switch with the final status line. In this case, both states can be disassembled or both assembled, or one can be assembled and the other disassembled and vice versa.
+In the previous section we already used this to demonstrate the reversal of the entire cube. You should use the `/ts` switch with the target state line. In this case, both states can be disassembled or both assembled, or one can be assembled and the other disassembled and vice versa.
 
 ### Obtaining the final state using a given instruction
 
