@@ -89,7 +89,7 @@ The initial state is set with the `/s` key, the instruction is set with the `/is
 
 **tb** - `TopBottom`.
 
-<rotation>:
+\<rotation\>:
 
 **>** - clockwise.
 
