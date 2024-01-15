@@ -71,6 +71,7 @@ In the previous section we already used this to demonstrate the reversal of the 
 ### Getting the target state using a given instruction
 
 The initial state is set with the `/s` key, the instruction is set with the `/is` key. Each instruction step is separated by a space and has the form `<face/projection>:<rotation>`, where <face/projection>:
+
 **f** - `Front`,
 
 **bo** - `Bottom`,
