@@ -50,7 +50,7 @@ the command line will look like:
 
 _Rubik2Console>go /s "goyg byrr bbwb gorg ywrw owyo"_
 
-After launch, we get instructions and final position:
+After launch, we get instructions and final state:
 ![run1](https://github.com/Leksiqq/rubik2.net/assets/103742789/2e3e3905-0f96-481f-b00b-10baab4c4ca3)
 
 You can use the `/v` switch to display states after each rotation:
